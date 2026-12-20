@@ -1,0 +1,198 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #2c3e50;
+}
+h1 {
+    color: #001c58;
+    text-align: center;
+    border-bottom: 0.2rem solid #001c58; 
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+
+h2 {
+    color: #001c58;
+    margin-top: 1.5rem;
+    border-bottom: 0.1rem solid #d4af37; 
+    padding-bottom: 0.3rem;
+}
+a:hover {
+    text-decoration: none;
+}
+header {
+    background-color: #001c58; /* Bleu roi Real Madrid */
+    border-bottom: 0.25rem solid #d4af37; /* Liseré or */
+    padding: 1rem 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #d4af37; /* Survol couleur or */
+    color: #001c58;
+}
+
+
+main {
+    max-width: 50rem; /* Limite la largeur du contenu principal */
+    margin: 2rem auto;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.1);/* Légère ombre */
+}
+
+h1 {
+    color: #001c58;
+    text-align: center;
+    border-bottom: 0.2rem solid #001c58;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+h2 {
+    color: #001c58;
+    margin-top: 1.5rem;
+}
+
+h3 {
+    color: #444444;
+}
+
+p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+/*  Images et Vidéos */
+img, video {
+    max-width: 100%;/* Rend les médias responsive (s'adaptent à l'écran) */
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 0.3rem;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+/*  Formulaire de contact */
+form {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border: 0.06rem solid #dddddd;
+    border-radius: 0.4rem;
+}
+
+form p {
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+    color: #001c58;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 0.06rem solid #ccc;
+    border-radius: 0.25rem;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #001c58;
+    box-shadow: 0 0 0.3rem rgba(0, 28, 88, 0.3);/* Effet lumineux lors de la saisie */
+}
+
+button[type="submit"], .btn-joueur {
+    display: inline-block;
+    background-color: #001c58;
+    color: #ffffff;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover, .btn-joueur:hover {
+    background-color: #d4af37;
+    color: #001c58;
+}
+
+.action-joueur {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+
+footer {
+    background-color: #001c58;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+    border-top: 0.25rem solid #d4af37;
+}
+
+.partie_footer p {
+    margin: 0.3rem 0;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.partie_footer a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+.partie_footer a:hover {
+    text-decoration: underline;
+}
+
+

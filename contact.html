@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/design.css">
+    <title>Contact - Le Real de Madrid</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Le Club</a></li>
+                <li><a href="kylian.html">Kylian Mbappé</a></li>
+                <li><a href="cv.html">Curriculum Vitae</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Me contacter</h1>
+        <p>Une question sur le site ou sur le Real Madrid ? N'hésitez pas à me laisser un message via le formulaire ci-dessous.</p>
+
+        <section class="section-formulaire">
+            <h2>Formulaire de contact</h2>
+            
+            <form action="confirmation.html" method="post">
+                <p>
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" required>
+                </p>
+
+                <p>
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom" required>
+                </p>
+
+                <p>
+                    <label for="email">Adresse e-mail :</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="sujet">Sujet :</label>
+                    <input type="text" id="sujet" name="sujet">
+                </p>
+
+                <p>
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Envoyer</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="partie_footer">
+            <p>&copy; 2026 - Créé par <strong>Demba KEITA</strong></p>
+            <p>IUT de Créteil-Vitry — BUT Informatique (R1.02)</p>
+            <p>Contact : <a href="mailto:demba.keita@etu.u-upec.fr">demba.keita@etu.u-upec.fr</a></p>
+        </div>
+    </footer>
+</body>
+</html>
